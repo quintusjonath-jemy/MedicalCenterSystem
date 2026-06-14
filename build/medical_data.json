@@ -1,0 +1,187 @@
+{
+    "appointments": [
+        {
+            "dateTime": "2026-06-14T10:00:00",
+            "doctorId": "D001",
+            "id": "A001",
+            "notes": "Patient complains of occasional shortness of breath.",
+            "patientId": "P001",
+            "reason": "Routine cardiac checkup",
+            "status": "Scheduled"
+        },
+        {
+            "dateTime": "2026-06-14T11:30:00",
+            "doctorId": "D003",
+            "id": "A002",
+            "notes": "Migraines frequency decreased, continue current medication.",
+            "patientId": "P002",
+            "reason": "Chronic migraine follow-up",
+            "status": "Completed"
+        },
+        {
+            "dateTime": "2026-06-14T14:00:00",
+            "doctorId": "D002",
+            "id": "A003",
+            "notes": "Check reactions to environmental allergens.",
+            "patientId": "P004",
+            "reason": "Pediatric allergy consultation",
+            "status": "Scheduled"
+        },
+        {
+            "dateTime": "2026-06-15T09:30:00",
+            "doctorId": "D004",
+            "id": "A004",
+            "notes": "Assess postoperative flexibility and pain level.",
+            "patientId": "P003",
+            "reason": "Knee replacement checkup",
+            "status": "Scheduled"
+        }
+    ],
+    "bills": [
+        {
+            "amount": 150,
+            "appointmentId": "A002",
+            "date": "2026-06-14",
+            "discount": 10,
+            "id": "B001",
+            "paymentStatus": "Paid",
+            "services": [
+                "Consultation Fee",
+                "Neurological Screening"
+            ],
+            "tax": 15,
+            "total": 155
+        },
+        {
+            "amount": 200,
+            "appointmentId": "A001",
+            "date": "2026-06-14",
+            "discount": 0,
+            "id": "B002",
+            "paymentStatus": "Unpaid",
+            "services": [
+                "Cardiology Consultation",
+                "ECG Scan"
+            ],
+            "tax": 20,
+            "total": 220
+        },
+        {
+            "amount": 120,
+            "appointmentId": "A003",
+            "date": "2026-06-14",
+            "discount": 5,
+            "id": "B003",
+            "paymentStatus": "Unpaid",
+            "services": [
+                "Pediatric Consultation",
+                "Skin Prick Test"
+            ],
+            "tax": 12,
+            "total": 127
+        }
+    ],
+    "doctors": [
+        {
+            "availability": "Mon-Wed 09:00-15:00",
+            "email": "s.jenkins@medicalcenter.com",
+            "id": "D001",
+            "name": "Dr. Sarah Jenkins",
+            "phone": "+1 (555) 019-2834",
+            "specialty": "Cardiology"
+        },
+        {
+            "availability": "Tue-Thu 10:00-17:00",
+            "email": "m.chen@medicalcenter.com",
+            "id": "D002",
+            "name": "Dr. Marcus Chen",
+            "phone": "+1 (555) 014-9982",
+            "specialty": "Pediatrics"
+        },
+        {
+            "availability": "Mon-Fri 09:00-13:00",
+            "email": "e.rostova@medicalcenter.com",
+            "id": "D003",
+            "name": "Dr. Elena Rostova",
+            "phone": "+1 (555) 018-4721",
+            "specialty": "Neurology"
+        },
+        {
+            "availability": "Wed-Fri 12:00-18:00",
+            "email": "d.kim@medicalcenter.com",
+            "id": "D004",
+            "name": "Dr. David Kim",
+            "phone": "+1 (555) 012-7634",
+            "specialty": "Orthopedics"
+        }
+    ],
+    "patients": [
+        {
+            "address": "123 Maple St, Springfield",
+            "allergies": [
+                "Penicillin"
+            ],
+            "bloodType": "A+",
+            "dob": "1980-05-14",
+            "email": "john.doe@email.com",
+            "gender": "Male",
+            "id": "P001",
+            "medicalHistory": [
+                "Hypertension",
+                "Mild Asthma"
+            ],
+            "name": "John Doe",
+            "phone": "+1 (555) 011-2233"
+        },
+        {
+            "address": "456 Oak Ave, Riverdale",
+            "allergies": [
+                "Peanuts",
+                "Sulfa Drugs"
+            ],
+            "bloodType": "O-",
+            "dob": "1993-11-23",
+            "email": "jane.smith@email.com",
+            "gender": "Female",
+            "id": "P002",
+            "medicalHistory": [
+                "None"
+            ],
+            "name": "Jane Smith",
+            "phone": "+1 (555) 015-4422"
+        },
+        {
+            "address": "789 Pine Rd, Metro City",
+            "allergies": [
+                "None"
+            ],
+            "bloodType": "B+",
+            "dob": "1957-08-09",
+            "email": "r.johnson@email.com",
+            "gender": "Male",
+            "id": "P003",
+            "medicalHistory": [
+                "Type 2 Diabetes",
+                "High Cholesterol"
+            ],
+            "name": "Robert Johnson",
+            "phone": "+1 (555) 017-8899"
+        },
+        {
+            "address": "101 Elm Blvd, Greenwood",
+            "allergies": [
+                "Shellfish"
+            ],
+            "bloodType": "AB+",
+            "dob": "2013-02-04",
+            "email": "emily.d@email.com",
+            "gender": "Female",
+            "id": "P004",
+            "medicalHistory": [
+                "Asthma"
+            ],
+            "name": "Emily Davis",
+            "phone": "+1 (555) 013-3377"
+        }
+    ]
+}

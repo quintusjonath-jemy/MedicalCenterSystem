@@ -1,0 +1,9 @@
+/home/jonath/Documents/code/C++/MedicalCenterSystem/build/CMakeFiles/MedicalCenterSystem.dir
+/home/jonath/Documents/code/C++/MedicalCenterSystem/build/CMakeFiles/edit_cache.dir
+/home/jonath/Documents/code/C++/MedicalCenterSystem/build/CMakeFiles/rebuild_cache.dir
+/home/jonath/Documents/code/C++/MedicalCenterSystem/build/CMakeFiles/list_install_components.dir
+/home/jonath/Documents/code/C++/MedicalCenterSystem/build/CMakeFiles/install.dir
+/home/jonath/Documents/code/C++/MedicalCenterSystem/build/CMakeFiles/install/local.dir
+/home/jonath/Documents/code/C++/MedicalCenterSystem/build/CMakeFiles/install/strip.dir
+/home/jonath/Documents/code/C++/MedicalCenterSystem/build/CMakeFiles/MedicalCenterSystem_autogen_timestamp_deps.dir
+/home/jonath/Documents/code/C++/MedicalCenterSystem/build/CMakeFiles/MedicalCenterSystem_autogen.dir

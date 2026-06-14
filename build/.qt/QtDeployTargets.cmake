@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_MedicalCenterSystem_FILE /home/jonath/Documents/code/C++/MedicalCenterSystem/build/MedicalCenterSystem)
+set(__QT_DEPLOY_TARGET_MedicalCenterSystem_TYPE EXECUTABLE)
